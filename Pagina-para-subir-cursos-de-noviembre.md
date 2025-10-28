@@ -1,2 +1,0 @@
----CURSO GRATIS DE IA (AMAZON): 
-https://www.linkedin.com/posts/ignacioroblesr_la-ia-generativa-ya-est%C3%A1-cambiando-el-mundo-share-7385755016906854401-vNHh?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAAunV1YB8siQoGP1DY3eBAhxCEhZ_qihgZ0&utm_campaign=whatsapp 
