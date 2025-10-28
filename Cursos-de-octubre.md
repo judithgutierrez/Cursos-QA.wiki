@@ -3,11 +3,11 @@ CURSOS GRATUITOS - RESUMEN PARA INSCRIPCIÓN Y FECHAS
 ************************
 
 
-Semana de la IA en productos digitales (27 al 31 de octubre de 2 a 3 pm Chile)
+**Semana de la IA en productos digitales** (27 al 31 de octubre de 2 a 3 pm Chile)
 INGRESO A CLASE: correo google
 INSCRIPCIÓN AL CURSO: https://www.facebook.com/share/19655kwAXC/
 
-curso de excel CAMCOP (Camara de Comercio y Capacitación)  (lun 27-10-2025  22:00 Chile) 
+**curso de excel CAMCOP (Camara de Comercio y Capacitación) ** (lun 27-10-2025  22:00 Chile) 
 INGRESO A CLASE en grupo whatsapp: O5 - Gestión de datos con Excel #2
 INSCRIPCIÓN AL CURSO:  https://www.facebook.com/share/p/1KN5RfFBNw/
 
