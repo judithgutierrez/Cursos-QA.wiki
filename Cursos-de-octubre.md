@@ -22,7 +22,7 @@ INSCRIPCIÓN AL CURSO:  https://www.facebook.com/share/p/1KN5RfFBNw/
 
 
 ******************************************************************
-------------------------------------------------------------------
+
 
 ### Black Friday Anticipada | Alumnos Daxus  
 **(30 de octubre  21:00 Chile)**
@@ -32,7 +32,7 @@ INSCRIPCIÓN AL CURSO: https://www.daxus.com/black-friday-alumnos-yt?utm_source
 
 
 ******************************************************************
-------------------------------------------------------------------
+
 
 
 
