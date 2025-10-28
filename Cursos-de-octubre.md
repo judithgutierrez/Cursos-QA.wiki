@@ -1,5 +1,5 @@
 # CURSOS GRATUITOS - RESUMEN PARA INSCRIPCIÓN Y FECHAS
-# (Recuerden que los emails y grupos de whatsapp aparecen solo después de inscribirse y si aceptan los grupos. Eso incluye certificados y comunicaciones de los organizadores)
+(Recuerden que los emails y grupos de whatsapp aparecen solo después de inscribirse y si aceptan los grupos. Eso incluye certificados y comunicaciones de los organizadores)
 ************************
 
 
