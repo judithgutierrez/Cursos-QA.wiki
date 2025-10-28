@@ -13,7 +13,7 @@ INSCRIPCIÓN AL CURSO: https://www.facebook.com/share/19655kwAXC/
 
 
 ******************************************************************
-------------------------------------------------------------------
+
 
 ### curso de excel CAMCOP (Camara de Comercio y Capacitación) 
 **(lun 27-10-2025  22:00 Chile)** 
