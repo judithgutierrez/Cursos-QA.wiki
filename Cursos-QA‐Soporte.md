@@ -1,8 +1,2 @@
-
----OTROS CURSOS GRATIS SIEMPRE VIGENTES:  Varios cursos gratis, acá el video informativo: https://www.facebook.com/reel/1825842898140046 
-la página para buscar cursos gratis relacionado a la página de facebook: https://alison.com/es 
-
----LES ACONSEJO REVISAR EN PÁGINA DEL SENCE DE FORMA PERIÓDICA POR CURSOS GRATUITOS INFORMÁTICOS: https://sence.gob.cl/personas/microsoft-y-sence
-
----CURSO GRATIS DE IA (AMAZON): 
-https://www.linkedin.com/posts/ignacioroblesr_la-ia-generativa-ya-est%C3%A1-cambiando-el-mundo-share-7385755016906854401-vNHh?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAAunV1YB8siQoGP1DY3eBAhxCEhZ_qihgZ0&utm_campaign=whatsapp 
+Certificado profesional de Soporte de TI de Google (Gratis 7 días, inscripción abierta: 13-11-2025)	
+https://www.coursera.org/professional-certificates/google-it-support/paidmedia?utm_medium=sem&utm_source=gg&utm_campaign=b2c_latam_google-it-support_google_ftcof_professional-certificates_px_dr_bau_gg_sem_pr-bd_s1_es_m_hyb_24-02_x&campaignid=21033823872&adgroupid=159168440356&device=c&keyword=cursos%20de%20ti&matchtype=b&network=g&devicemodel=&creativeid=691424839431&assetgroupid=&targetid=kwd-462634557287&extensionid=&placement=&gad_source=1&gad_campaignid=21033823872&gbraid=0AAAAADdKX6bid0a6cnfnoM9YKqovgB7AY&gclid=CjwKCAiAoNbIBhB5EiwAZFbYGDGzZ6Ma1nKM0v73PuEFpHRbChxBUSfaomS43m7ialUPJDCW2XS_UhoCGTIQAvD_BwE
