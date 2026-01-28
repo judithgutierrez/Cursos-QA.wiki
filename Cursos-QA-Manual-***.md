@@ -1,6 +1,6 @@
 ****************************
 ****************************
-ULTIMA ACTUALIZACION 2025
+ULTIMA ACTUALIZACION 28 Enero 2026
 
 ****************************
 ****************************
@@ -8,6 +8,13 @@ ULTIMA ACTUALIZACION 2025
 
 ****************************
 ****************************
+
+## (4)
+## BOOTCAMP DE TESTING: AYUDAMOS A PROFESIONALES INSATISFECHOS CON SUS EMPLEOS A MEJORAR SUS INGRESOS Y OPORTUNIDADES LABORALES ESPECIALIZÁNDOTE EN TESTING DE SOFTWARE, EN SOLO 5 MESES.
+
+https://www.testingenchile.cl/bootcamp-de-testing/
+
+***
 
 ## (3)
 
