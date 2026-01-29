@@ -1,14 +1,5 @@
-***
-***
-ULTIMA ACTUALIZACIÓN 29 Enero 2026
-***
-***
 
-# (3)
-# Certificación CISSP
 
-Porqué certificarse CISSP:
-https://enigmasecurity.cl/noticias-4193/
 
 
 
