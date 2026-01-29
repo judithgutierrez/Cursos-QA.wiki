@@ -10,8 +10,7 @@ ULTIMA ACTUALIZACIÓN 29 Enero 2026
 Porqué certificarse CISSP:
 https://enigmasecurity.cl/noticias-4193/
 
-curso de Certificación CISSP (gratis y pagados):
-https://cybermentor.net/certificacion-cissp/
+
 
 
 ***
