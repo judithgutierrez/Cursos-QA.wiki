@@ -6,7 +6,7 @@ ULTIMA ACTUALIZACIÓN 2025
 
 
 # (2)
-### Para iniciar aprendizaje de Automatización
+### Para iniciar aprendizaje de Automatización (gratis)
 https://www.linkedin.com/posts/blassx31_playwright-typescript-webautomation-activity-7397320236737249280-JZ1B?utm_source=share&utm_medium=member_android&rcm=ACoAAAdHR8ABQo4XYjGDM-SFRI6UmCZeBsip6rU 
 
 ***
