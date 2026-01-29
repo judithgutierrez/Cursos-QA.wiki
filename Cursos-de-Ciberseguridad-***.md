@@ -3,8 +3,15 @@
 ÚLTIMA ACTUALIZACIÓN 29 DE ENERO 2026
 ***
 ***
+Porqué certificarse CISSP:
+https://enigmasecurity.cl/noticias-4193/
+
+curso de Certificación CISSP (gratis y pagados):
+https://cybermentor.net/certificacion-cissp/
 
 
+*** 
+***
 # Los 8 Dominios de Ciberseguridad que propone la certificación CISSP:
 ***
 ## Dominio 1: Seguridad y Gestión de Riesgos 
