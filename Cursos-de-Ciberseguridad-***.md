@@ -7,7 +7,7 @@
 
 # Los 8 Dominios de Ciberseguridad que propone la certificación CISSP:
 ***
-## Dominio 1: Seguridad y Gestión de Riesgos: Las empresas deben poder gestionar las defensas de sus activos y datos críticos
+## Dominio 1: Seguridad y Gestión de Riesgos 
 
 
 
