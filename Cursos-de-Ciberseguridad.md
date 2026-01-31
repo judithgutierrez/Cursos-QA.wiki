@@ -10,13 +10,19 @@
 
 
 ## Los 8 Dominios de Ciberseguridad:
+
+***
 ***
 ### Dominio 1: Seguridad y Gestión de Riesgos 
-
-**Gestión de la calidad** 
-      **De Procesos de una empresa informática**
+***
+**1.1- Gestión de la calidad** 
+***
+      **1.1- De Procesos de una empresa informática**
 
 - Norma 27000: https://www.youtube.com/watch?v=X3puc8dJWFw (gratis)
+- Norma 25000: https://iso25000.com/index.php/normas-iso-25000 (gratis)
+***
+
 
 
 
