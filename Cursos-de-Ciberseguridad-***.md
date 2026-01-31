@@ -1,3 +1,6 @@
+# Estamos construyendo las páginas con versión gratuita de Github.
+# Por favor ten paciencia, mientras buscamos material para ti.
+
 ***
 ***
 ÚLTIMA ACTUALIZACIÓN 29 DE ENERO 2026
