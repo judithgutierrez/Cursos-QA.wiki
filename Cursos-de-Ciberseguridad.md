@@ -13,7 +13,7 @@
 ***
 ### Dominio 1: Seguridad y Gestión de Riesgos 
 
-**Gestión de la calidad en una empresa informática**
+**Gestión de la calidad de Procesos de una empresa informática**
 
 - Norma 27000: https://www.youtube.com/watch?v=X3puc8dJWFw (gratis)
 
