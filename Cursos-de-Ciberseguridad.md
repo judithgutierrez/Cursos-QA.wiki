@@ -1,3 +1,4 @@
+# Si llegaste a esta página y viste actualizaciones es porque trabajamos para ayudarte, pero aún no está lista.
 # Estamos construyendo las páginas con versión gratuita de Github.
 # Por favor ten paciencia, mientras buscamos material para ti.
 
