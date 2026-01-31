@@ -15,7 +15,7 @@
 
 **Gestión de la calidad en una empresa informática**
 
-- Norma 27000
+- Norma 27000: https://www.youtube.com/watch?v=X3puc8dJWFw (gratis)
 
 
 
